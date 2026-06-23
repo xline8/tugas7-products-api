@@ -33,17 +33,32 @@ interface Product {
 ## Struktur Folder
 
 ```
-src/
-├── main.ts
-├── app.module.ts
-└── products/
-    ├── product.interface.ts
-    ├── products.module.ts
-    ├── products.controller.ts
-    ├── products.service.ts
-    └── dto/
-        ├── create-product.dto.ts
-        └── update-product.dto.ts
+tugas7-products/
+├── src/
+│   ├── main.ts
+│   ├── app.module.ts
+│   ├── app.controller.ts
+│   ├── app.controller.spec.ts
+│   ├── app.service.ts
+│   └── products/
+│       ├── product.interface.ts
+│       ├── products.module.ts
+│       ├── products.controller.ts
+│       ├── products.service.ts
+│       └── dto/
+│           ├── create-product.dto.ts
+│           └── update-product.dto.ts
+├── test/
+│   ├── app.e2e-spec.ts
+│   └── jest-e2e.json
+├── .gitignore
+├── .prettierrc
+├── eslint.config.mjs
+├── nest-cli.json
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+└── tsconfig.build.json
 ```
 
 ## Cara Menjalankan
